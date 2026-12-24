@@ -43037,3 +43037,4 @@
 {"reason":"Provide latitude and longitude, or a bounding_box.","error":true}
 {"error":true,"reason":"Hourly API request limit exceeded. Please try again in the next hour."}
 {"reason":"Provide latitude and longitude, or a bounding_box.","error":true}
+{"error":true,"reason":"Provide latitude and longitude, or a bounding_box."}
